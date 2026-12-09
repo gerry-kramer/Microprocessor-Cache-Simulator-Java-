@@ -34,7 +34,8 @@ java Cache_Simulate <filename>.mc blockSizeInWords numberOfSets blocksPerSet
 
 - `Cache_Simulate.java` – Main simulation logic for cache and memory interaction
 - `machineCode.mc` – Sample machine code file for testing
-- `.asm files` – Original assembly test cases (currently not usable without the original assembler)
+- `.asm files` – Original assembly test cases
+- `LC3101a.c` - Assembler file for converting assembly into machine code (created by FSU professor Gary Tyson)
 
 # !!! LIMITATIONS / DISCLAIMER !!!
 
