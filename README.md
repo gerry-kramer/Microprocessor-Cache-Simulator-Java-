@@ -23,6 +23,8 @@ This project is a microprocessor simulator with cache implementation. The microp
 
 ## How to Run
 
+Make sure your machine has a full JDK installed before running.
+
 ```
 javac Cache_Simulate.java
 java Cache_Simulate <filename>.mc blockSizeInWords numberOfSets blocksPerSet
