@@ -9,6 +9,9 @@ LC3101a.exe
 # Machine code files
 *.mc
 
+# Code Workspaces
+*.code-workspace
+
 # Log files
 *.log
 
