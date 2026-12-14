@@ -6,6 +6,9 @@
 LC3101a
 LC3101a.exe
 
+# Machine code files
+*.mc
+
 # Log files
 *.log
 
