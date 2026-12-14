@@ -26,9 +26,17 @@ This project is a microprocessor simulator with cache implementation. The microp
 Make sure your machine has a full JDK installed before running.
 
 ```
-javac Cache_Simulate.java
-java Cache_Simulate <filename>.mc blockSizeInWords numberOfSets blocksPerSet
+gcc LC3101a.c -o LC3101a # compiles the assembler
+./LC3101a <filename>.asm <filename>.mc # runs the assembler to convert assembly code into machine code
+javac Cache_Simulate.java # compiles the cache simulator
+java Cache_Simulate <filename>.mc blockSizeInWords numberOfSets blocksPerSet # runs the cache simulator and outputs operations to the terminal
 ```
+
+## Screenshots
+
+Terminal commands & output example
+
+![Terminal commands & output example](images/terminal_output_example.png)
 
 ## File Overview
 
