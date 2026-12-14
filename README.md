@@ -27,7 +27,7 @@ Make sure your machine has a full JDK installed before running.
 
 ```bash
 gcc LC3101a.c -o LC3101a # compiles the assembler
-./LC3101a ${filename}.asm ${filename}.mc # runs the assembler
+./LC3101a $filename.asm ${filename}.mc # runs the assembler
 # to convert assembly code into machine code
 javac Cache_Simulate.java # compiles the cache simulator
 java Cache_Simulate ${filename}.mc ${blockSizeInWords} ${numberOfSets} ${blocksPerSet}
