@@ -25,7 +25,7 @@ This project is a microprocessor simulator with cache implementation. The microp
 
 Make sure your machine has a full JDK installed before running.
 
-```
+```bash
 gcc LC3101a.c -o LC3101a # compiles the assembler
 ./LC3101a <filename>.asm <filename>.mc # runs the assembler
 # to convert assembly code into machine code
